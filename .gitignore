@@ -1,0 +1,23 @@
+# Data & generated output
+output/
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Spark / Java
+*.class
+.ivy2/
+derby.log
+metastore_db/
+
+# macOS
+.DS_Store
